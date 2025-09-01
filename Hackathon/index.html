@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Simple Food Matcher</title>
+  <script src="./script.js" defer></script>
+  <style>
+    body { font-family: sans-serif; padding: 2rem; }
+    .card { border: 1px solid #ccc; padding: 1rem; margin: 1rem 0; cursor: pointer; background: #f9f9f9; }
+    .card:hover { background: #e0ffe0; }
+  </style>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>🥕 Simple Food Matcher</h1>
+  <form id="ingredientForm">
+    <input type="text" id="ingredients" placeholder="e.g. chicken, tomatoes" required />
+    <button type="submit">Find Recipes</button>
+  </form>
+  <div id="recipeCards"></div>
+</body>
+</html>
